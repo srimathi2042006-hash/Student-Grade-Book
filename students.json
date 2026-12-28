@@ -1,0 +1,29 @@
+[
+    {
+        "student_id": "101",
+        "name": "sri",
+        "courses": {
+            "mca": [
+                90.0
+            ]
+        }
+    },
+    {
+        "student_id": "102",
+        "name": "mathi",
+        "courses": {
+            "bca": [
+                50.0
+            ]
+        }
+    },
+    {
+        "student_id": "103",
+        "name": "suba",
+        "courses": {
+            "bcom": [
+                99.0
+            ]
+        }
+    }
+]
